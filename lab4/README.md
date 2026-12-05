@@ -1,5 +1,91 @@
-# Vue 3 + Vite
+# Лабораторна робота №4
+# Горкун Ярослав ЗІПЗ 23-1
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+## Тема
+Управління станом застосунку за допомогою Pinia та локалізація інтерфейсу через Vue I18n.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Мета роботи
+Навчитися використовувати Pinia для централізованого управління станом застосунку, реалізувати збереження даних у localStorage та додати підтримку декількох мов за допомогою Vue I18n.
+
+## Опис проєкту
+У межах лабораторної роботи розроблено вебзастосунок TECHSTORE, який містить каталог товарів, кошик та сторінку профілю користувача.
+
+Реалізовано додавання та видалення товарів, підрахунок загальної вартості, валідацію форми профілю, перемикання української та англійської мов, а також збереження даних після перезавантаження сторінки.
+
+## Використані технології
+- Vue 3
+- JavaScript
+- Vite
+- Pinia
+- pinia-plugin-persistedstate
+- Vue I18n
+- Vue Router
+- CSS
+- LocalStorage
+
+## Управління станом та локалізація
+- Створено окремі Pinia Store для налаштувань і кошика.
+- Реалізовано збереження стану через localStorage.
+- Додано перемикання між українською та англійською мовами.
+- Налаштовано синхронізацію вибраної мови з Pinia та Vue I18n.
+- Реалізовано маршрутизацію між сторінками каталогу, кошика та профілю.
+
+## Запуск проєкту
+
+Встановлення залежностей:
+
+```bash
+npm install
+```
+
+Запуск локального сервера:
+
+```bash
+npm run dev
+```
+
+Створення production-збірки:
+
+```bash
+npm run build
+```
+
+## Структура проєкту
+
+```text
+src/
+├── components/
+├── data/
+│   └── products.js
+├── locales/
+│   ├── en.js
+│   └── ua.js
+├── pages/
+│   ├── Catalog.vue
+│   ├── Cart.vue
+│   └── Profile.vue
+├── router/
+│   └── index.js
+├── stores/
+│   ├── cart.js
+│   └── settings.js
+├── App.vue
+├── i18n.js
+├── main.js
+└── style.css
+```
+
+## Скріншоти
+
+### Каталог товарів
+![Каталог товарів](screenshots/image1.png)
+
+### Кошик
+![Кошик](screenshots/image2.png)
+
+### Профіль користувача
+![Профіль користувача](screenshots/image3.png)
+
+### Англійська локалізація
+![Англійська локалізація](screenshots/image4.png)
+
